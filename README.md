@@ -200,3 +200,26 @@ logging:
     org.hibernate.SQL: DEBUG
     org.hibernate.type.descriptor.sql.BasicBinder: TRACE
 ```
+
+## Comandos Gradle
+
+### Executar a aplicação
+```bash
+# Windows
+./gradlew bootRun
+
+# Linux/Mac
+./gradlew bootRun
+```
+
+### Build do projeto
+```bash
+# Compilar e gerar JAR
+./gradlew build
+
+# Limpar build anterior
+./gradlew clean
+
+# Build completo (clean + build)
+./gradlew clean build
+```
