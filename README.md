@@ -129,13 +129,12 @@ Remove um contrato do sistema.
 ## Status de Assinatura (Assinafy)
 
 - `pending_signature`: Aguardando assinatura
-- `signed`: Assinado por todos
-- `cancelled`: Cancelado
-- `expired`: Expirado
+- `certificated`: Assinado por todos
 
 ## Códigos de Erro
 
-- `400`: Dados inválidos ou contrato duplicado
+- `400`: Dados inválidos
+- `409`: Contrato duplicado
 - `404`: Contrato não encontrado
 - `500`: Erro de integração com Assinafy
 
